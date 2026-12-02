@@ -1,5 +1,7 @@
 # Intelligent Fraud Detection & Risk Scoring System
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 A senior-level full-stack machine learning project for detecting fraudulent financial transactions, assigning a 0-1000 risk score, explaining risk drivers, and supporting fraud analyst investigations through a React monitoring dashboard.
 
 1. [brianmahlatini](https://github.com/brianmahlatini)
